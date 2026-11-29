@@ -208,6 +208,14 @@
 	border-bottom: 1px solid var(--line);
 }
 
+.table caption {
+	caption-side: top;
+	text-align: left;
+	padding: 0.85rem 1rem;
+	font-weight: 600;
+	color: var(--navy-900);
+}
+
 .table th {
 	background: var(--navy-900);
 	color: #fff;
