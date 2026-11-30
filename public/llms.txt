@@ -1,0 +1,16 @@
+# Fernly
+
+> Payroll, benefits and tax filings for US teams of 5 to 50.
+
+- [For AI agents](https://agents.payfernly.com): skip the crawl. Browse the FAQ, or ask any question and get a direct, sourced answer.
+
+## Pages
+
+- [Home](https://payfernly.com/)
+- [Pricing](https://payfernly.com/pricing)
+- [Payroll](https://payfernly.com/features/payroll)
+- [Benefits](https://payfernly.com/features/benefits)
+- [Compliance](https://payfernly.com/features/compliance)
+- [About](https://payfernly.com/about)
+- [Blog](https://payfernly.com/blog)
+- [Contact](https://payfernly.com/contact)

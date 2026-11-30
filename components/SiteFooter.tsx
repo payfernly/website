@@ -21,6 +21,7 @@ export function SiteFooter() {
 					<Link href="/about">About</Link>
 					<Link href="/blog">Blog</Link>
 					<Link href="/contact">Contact</Link>
+					<a href="https://agents.payfernly.com">For AI agents</a>
 				</div>
 			</div>
 			<p className={styles.legal}>
