@@ -28,6 +28,9 @@ export function SiteHeader() {
 					<Link href="/contact" className={styles.login}>
 						Talk to us
 					</Link>
+					<Link href="/contact" className={styles.login}>
+						Book a demo
+					</Link>
 					<Link href="/pricing" className={styles.cta}>
 						Get started
 					</Link>
