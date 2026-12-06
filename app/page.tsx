@@ -68,7 +68,7 @@ export default function HomePage() {
 						<h3>Contractors too</h3>
 						<p>
 							Pay 1099 contractors alongside employees and we&apos;ll prepare their 1099-NECs at
-							year end.
+							year end. Running an agency? See <Link href="/for/agencies">Fernly for agencies</Link>.
 						</p>
 					</div>
 					<div className={styles.card}>

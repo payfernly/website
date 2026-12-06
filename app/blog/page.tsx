@@ -17,7 +17,8 @@ export default function BlogIndexPage() {
 			<h1>Payroll, in plain English.</h1>
 			<p className={styles.lede}>
 				Notes from our payroll specialists on the questions small-company operators ask us every
-				week.
+				week. Stuck on a term? Look it up in our{" "}
+				<Link href="/glossary">payroll glossary</Link>.
 			</p>
 			<ul className={styles.postList}>
 				{POSTS.map((post) => (
