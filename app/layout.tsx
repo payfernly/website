@@ -19,6 +19,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
 	return (
 		<html lang="en">
+			<head>
+				{/* Letter: counts people and AI agents on every page, and turns on Letter Edit (⌘L). */}
+				<script dangerouslySetInnerHTML={{ __html: "(function(w,d){var h=null;try{var l=w.localStorage,p=JSON.parse(l.getItem(\"lv:vp:\"+\"lv_pub_vyyklm2zei0phbxbfpynh5kw\")||\"[]\"),q=(location.pathname||\"/\").replace(/\\/{2,}/g,\"/\").replace(/(.)\\/+$/,\"$1\");if(p.indexOf(q)>=0){w.__lvHeld=1;h=d.createElement(\"style\");h.textContent=\"html{opacity:0!important}\";d.head.appendChild(h)}}catch(e){}w.__lvReveal=function(){if(h&&h.parentNode)h.parentNode.removeChild(h);h=null};setTimeout(function(){if(h)w.__lvLate=1;w.__lvReveal()},300);var s=d.createElement(\"script\");s.src=\"https://lettervisit.com/v.js?k=lv_pub_vyyklm2zei0phbxbfpynh5kw\";s.async=true;s.setAttribute(\"data-key\",\"lv_pub_vyyklm2zei0phbxbfpynh5kw\");s.onerror=w.__lvReveal;d.head.appendChild(s)})(window,document)" }} />
+			</head>
 			<body>
 				<SiteHeader />
 				<main>{children}</main>
