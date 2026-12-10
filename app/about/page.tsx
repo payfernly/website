@@ -14,7 +14,7 @@ export default function AboutPage() {
 		<>
 			<section className={styles.narrow}>
 				<p className={styles.eyebrow}>About Fernly</p>
-				<h1>About Fernly, check gu9nnv</h1>
+				<h1>We&apos;re the payroll team small companies don&apos;t have.</h1>
 				<p className={styles.lede}>
 					Fernly started in 2021, in a co-working space above a bike shop in Portland, Oregon.
 					Priya Raman had spent six years running payroll and HR at a 30-person design studio.
