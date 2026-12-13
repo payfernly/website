@@ -214,6 +214,20 @@
 	font-weight: 600;
 }
 
+.table caption {
+	caption-side: top;
+	text-align: left;
+	padding: 0 0 0.75rem;
+	font-weight: 700;
+	color: var(--navy-900);
+}
+
+.table tbody th {
+	background: var(--surface);
+	color: var(--navy-900);
+	vertical-align: top;
+}
+
 .postMeta {
 	color: var(--ink-muted);
 	font-size: 0.9rem;
